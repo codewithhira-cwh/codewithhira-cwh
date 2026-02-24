@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack & Cybersecurity Enthusiast from India</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=500&color=00F7F7&center=true&vCenter=true&width=435&lines=Code.+Secure.+Innovate.;Full+Stack+in+Progress;Ethical+Hacking+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=500&color=00F7F7&center=true&vCenter=true&width=435&lines=Code.+Secure.+Innovate.;Full+Stack+&+Cybersecurity+Enthusiast+from+India" alt="Typing SVG" />
 </p>
 
 <p align="center">
