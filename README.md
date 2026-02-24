@@ -19,7 +19,7 @@
 
 ## 🚀 About Me
 
-- 🎓 **12th Grade Student** passionate about IT & Coding  
+- 🎓 **Full Stack & Cybersecurity Enthusiast from India**  
 - 🌱 Currently building foundation in **HTML, CSS, JavaScript**  
 - 🔐 Deep interest in **Cybersecurity & Ethical Hacking** (strictly legal & educational)  
 - 💡 Love turning ideas into real-world projects  
