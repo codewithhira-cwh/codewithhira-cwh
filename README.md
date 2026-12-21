@@ -647,6 +647,16 @@
 
 <div align="center">
 
+![HIRA — 3D CONTRIBUTION MATRIX](https://img.shields.io/badge/%20-HIRA%20%E2%80%94%203D%20CONTRIBUTION%20MATRIX-b51f37?style=for-the-badge&labelColor=090609)
+
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="HIRA's 3D GitHub contribution graph in night-view style"/>
+
+<sub>LIVE GENERATED VISUAL // refreshed daily by GitHub Actions</sub>
+
+</div>
+
+<div align="center">
+
 ![THE WORK LEAVES A TRACE](https://img.shields.io/badge/%20-THE%20WORK%20LEAVES%20A%20TRACE-77717a?style=flat-square&labelColor=090609)
 
 </div>
