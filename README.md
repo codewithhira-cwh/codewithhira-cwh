@@ -1,104 +1,125 @@
-<!--
-  HIRA / THE QUIET OBSERVER
-  A complete identity-led GitHub profile.
--->
+<!-- HIRA // THE GOD'S EYE — original Death Note-inspired identity dossier -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050509,35:120d20,70:261443,100:6040a0&height=250&section=header&text=HIRA&fontSize=88&fontColor=ffffff&fontAlignY=39&desc=HIRALAL%20KUMAR%20%E2%80%94%20CODEWITHHIRA&descSize=15&descAlignY=66&descColor=d8c9ff" width="100%" alt="HIRA — Hiralal Kumar" />
+<img src="https://raw.githubusercontent.com/codewithhira-cwh/codewithhira-cwh/hira-gods-eye-redesign/assets/gods-eye-banner.svg" width="100%" alt="HIRA — The God's Eye, original identity artwork"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3200&pause=900&color=C4B5FD&center=true&vCenter=true&width=650&lines=THE+QUIET+OBSERVER.;THE+CURIOUS+BUILDER.;THINK+DEEPLY.+BUILD+PATIENTLY.;TURNING+QUESTIONS+INTO+CREATIONS." alt="Identity tagline" />
+<img src="https://img.shields.io/badge/CASE%20FILE-CWH--001-8f182c?style=for-the-badge&labelColor=090609" alt="Case file CWH-001"/>
+<img src="https://img.shields.io/badge/CLASSIFICATION-IDENTITY%20ARCHIVE-292126?style=for-the-badge&labelColor=090609" alt="Identity archive"/>
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-8f182c?style=for-the-badge&labelColor=090609" alt="Active status"/>
 
 <br/><br/>
 
-<a href="https://github.com/codewithhira-cwh?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-MY%20WORK-21143A?style=for-the-badge&logo=github&logoColor=D8C8FF" alt="Explore my work"/></a>
-<a href="https://codehira-ai.vercel.app"><img src="https://img.shields.io/badge/ENTER-CODEWITHHIRA-21143A?style=for-the-badge&logo=vercel&logoColor=D8C8FF" alt="CODEWITHHIRA website"/></a>
-<a href="mailto:codewithhira2@gmail.com"><img src="https://img.shields.io/badge/CONTACT-HIRA-21143A?style=for-the-badge&logo=gmail&logoColor=D8C8FF" alt="Contact"/></a>
+### A MIND THAT WATCHES. A MIND THAT BUILDS.
+
+**Not a character. Not a copy. An original identity.**
+
+[OPEN THE REPOSITORIES](https://github.com/codewithhira-cwh?tab=repositories) &nbsp;·&nbsp; [ENTER CODEWITHHIRA](https://codehira-ai.vercel.app)
 
 </div>
 
 ---
 
-<div align="center">
+<table>
+<tr>
+<td width="56%" valign="top">
 
-<sub>01 — IDENTITY / WHO IS BEHIND THE SCREEN?</sub>
+<sub>01 / SUBJECT IDENTIFICATION</sub>
 
 # HIRALAL KUMAR
-### HIRA · FOUNDER OF CODEWITHHIRA
 
-**QUIET MIND. UNUSUAL QUESTIONS. RELENTLESS CREATION.**
+### HIRA — FOUNDER, CODEWITHHIRA
 
-</div>
+I'm an introvert, a curious thinker, and a builder in progress. I study how things work, question what I don't understand, and turn ideas into experiments.
 
-<table>
-<tr>
-<td width="58%" valign="top">
+Currently pursuing **BCA** while exploring software development and AI.
 
-I'm an introvert by nature, curious by default, and ambitious about what I can build.
+I don't need to be the loudest person in the room. I'd rather make something worth noticing.
 
-I'm currently a **BCA student** exploring software development and artificial intelligence through hands-on work. I enjoy taking things apart conceptually, understanding why they work, and experimenting until an idea becomes something real.
-
-I don't build to look busy. I build to understand more than I understood yesterday.
+> **THE PRINCIPLE:** Understand deeply. Build honestly. Improve continuously.
 
 </td>
-<td width="42%" valign="top">
+<td width="44%" valign="top">
 
-<div align="center">
+<sub>SUBJECT PROFILE / CWH-001</sub>
 
-### PERSONALITY / SYSTEM PROFILE
-
-| SIGNAL | MY DEFAULT |
+| ATTRIBUTE | RECORD |
 |:--|:--|
+| Identity | HIRA |
+| Name | Hiralal Kumar |
+| Role | Founder |
+| Organization | CODEWITHHIRA |
 | Nature | Introvert |
-| Mindset | Curious |
-| Thinking | Analytical |
-| Drive | Ambitious |
-| Approach | Experiment first |
-| Direction | Create useful things |
+| Core drive | Curiosity |
+| Operating mode | Observe → Think → Build |
+| Current chapter | BCA / Software / AI |
 
-<sub>STATUS: ALWAYS LEARNING</sub>
-
+<div align="center">
+<img src="https://img.shields.io/badge/FILE-UNDER%20DEVELOPMENT-8f182c?style=flat-square&labelColor=090609" alt="File under development"/>
 </div>
+
 </td>
 </tr>
 </table>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171020,100:30204a&height=2&section=header" width="100%" alt="section divider"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090609,50:52101d,100:090609&height=3&section=header" width="100%" alt="Crimson divider"/>
 
-<sub>02 — THE MIND / MY OPERATING PATTERN</sub>
+<sub>02 / PSYCHOLOGICAL BLUEPRINT</sub>
+
+# THE MIND BEHIND THE NAME
+
+*Five signals. One evolving system.*
 
 </div>
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="20%" align="center">
 
-<img src="https://img.shields.io/badge/01-OBSERVE-21143A?style=for-the-badge&labelColor=09070F" alt="Observe"/>
+### 01
 
-### Notice first.
+**OBSERVER**
 
-I pay attention to details, patterns, and things people often overlook.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-<img src="https://img.shields.io/badge/02-QUESTION-21143A?style=for-the-badge&labelColor=09070F" alt="Question"/>
-
-### Ask why.
-
-I don't want to just copy an answer. I want to understand the reason behind it.
+<sub>Notices details</sub>
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="20%" align="center">
 
-<img src="https://img.shields.io/badge/03-CREATE-21143A?style=for-the-badge&labelColor=09070F" alt="Create"/>
+### 02
 
-### Make it real.
+**CURIOUS**
 
-I turn what I learn into experiments, projects, and better versions.
+<sub>Questions why</sub>
+
+</td>
+<td width="20%" align="center">
+
+### 03
+
+**THINKER**
+
+<sub>Looks deeper</sub>
+
+</td>
+<td width="20%" align="center">
+
+### 04
+
+**INTROVERT**
+
+<sub>Values focus</sub>
+
+</td>
+<td width="20%" align="center">
+
+### 05
+
+**BUILDER**
+
+<sub>Turns ideas real</sub>
 
 </td>
 </tr>
@@ -106,9 +127,9 @@ I turn what I learn into experiments, projects, and better versions.
 
 <div align="center">
 
-**OBSERVE → QUESTION → EXPERIMENT → BUILD → IMPROVE**
+**OBSERVE** ━━━ **QUESTION** ━━━ **ANALYZE** ━━━ **CREATE**
 
-<sub>Not a shortcut. A process.</sub>
+<sub>My process is not a superpower. It is a habit I keep developing.</sub>
 
 </div>
 
@@ -116,11 +137,11 @@ I turn what I learn into experiments, projects, and better versions.
 
 <div align="center">
 
-<sub>03 — THE WORKBENCH / THINGS I'M BUILDING</sub>
+<sub>03 / THE BLACK NOTEBOOK</sub>
 
-# SELECTED PROJECTS
+# PROJECT CASE FILES
 
-*The work matters more than the labels. These repositories are part of the journey.*
+*Every repository is an experiment. Every experiment leaves evidence.*
 
 </div>
 
@@ -130,34 +151,50 @@ I turn what I learn into experiments, projects, and better versions.
 
 <div align="center">
 
-<a href="https://github.com/codewithhira-cwh/hira-ai"><img src="https://img.shields.io/badge/PROJECT_01-HIRA_AI-24133D?style=for-the-badge&logo=github&logoColor=DCCBFF" alt="HIRA AI"/></a>
+<img src="https://img.shields.io/badge/CASE-001-9d1b32?style=for-the-badge&labelColor=090609" alt="Case 001"/>
 
-### HIRA AI
+# HIRA AI
+
+**THE ASSISTANT PROJECT**
 
 </div>
 
-An evolving AI assistant project. The goal is to explore practical AI experiences and build a system that can grow through real development.
+An evolving AI assistant project exploring practical AI experiences, backend systems, and product development.
 
-**FOCUS:** AI · Backend · Product building
+- **DOMAIN** / Artificial Intelligence
+- **FOCUS** / Backend · Product engineering
+- **STATE** / Active development
 
-[OPEN SOURCE REPOSITORY ↗](https://github.com/codewithhira-cwh/hira-ai)
+<div align="center">
+
+[ ACCESS CASE FILE ↗ ](https://github.com/codewithhira-cwh/hira-ai)
+
+</div>
 
 </td>
 <td width="50%" valign="top">
 
 <div align="center">
 
-<a href="https://github.com/codewithhira-cwh/codewithhira-3d-universe"><img src="https://img.shields.io/badge/PROJECT_02-3D_UNIVERSE-24133D?style=for-the-badge&logo=github&logoColor=DCCBFF" alt="3D Universe"/></a>
+<img src="https://img.shields.io/badge/CASE-002-9d1b32?style=for-the-badge&labelColor=090609" alt="Case 002"/>
 
-### 3D UNIVERSE
+# 3D UNIVERSE
+
+**THE SPATIAL EXPERIMENT**
 
 </div>
 
-A creative web experiment focused on immersive interfaces, visual exploration, and interactive digital experiences.
+A creative web experiment around immersive interfaces, visual exploration, and interactive digital experiences.
 
-**FOCUS:** Web · 3D · Interface design
+- **DOMAIN** / Web experiences
+- **FOCUS** / 3D · Interface design
+- **STATE** / Project experiment
 
-[OPEN SOURCE REPOSITORY ↗](https://github.com/codewithhira-cwh/codewithhira-3d-universe)
+<div align="center">
+
+[ ACCESS CASE FILE ↗ ](https://github.com/codewithhira-cwh/codewithhira-3d-universe)
+
+</div>
 
 </td>
 </tr>
@@ -166,34 +203,50 @@ A creative web experiment focused on immersive interfaces, visual exploration, a
 
 <div align="center">
 
-<a href="https://github.com/codewithhira-cwh/codewithhira-achievements"><img src="https://img.shields.io/badge/PROJECT_03-ACHIEVEMENTS-24133D?style=for-the-badge&logo=github&logoColor=DCCBFF" alt="Achievements"/></a>
+<img src="https://img.shields.io/badge/CASE-003-9d1b32?style=for-the-badge&labelColor=090609" alt="Case 003"/>
 
-### ACHIEVEMENTS
+# ACHIEVEMENTS
+
+**THE PROGRESS RECORD**
 
 </div>
 
-A personal GitHub challenge space for tracking progress, learning through milestones, and celebrating consistency.
+A personal GitHub challenge space for tracking milestones, learning through practice, and documenting progress.
 
-**FOCUS:** GitHub · Open source · Progress
+- **DOMAIN** / Open source
+- **FOCUS** / GitHub · Consistency
+- **STATE** / Ongoing
 
-[OPEN SOURCE REPOSITORY ↗](https://github.com/codewithhira-cwh/codewithhira-achievements)
+<div align="center">
+
+[ ACCESS CASE FILE ↗ ](https://github.com/codewithhira-cwh/codewithhira-achievements)
+
+</div>
 
 </td>
 <td width="50%" valign="top">
 
 <div align="center">
 
-<a href="https://github.com/codewithhira-cwh?tab=repositories"><img src="https://img.shields.io/badge/PROJECT_04-OPEN_LAB-24133D?style=for-the-badge&logo=github&logoColor=DCCBFF" alt="Open Lab"/></a>
+<img src="https://img.shields.io/badge/CASE-004-9d1b32?style=for-the-badge&labelColor=090609" alt="Case 004"/>
 
-### THE OPEN LAB
+# THE OPEN LAB
+
+**UNFILED EXPERIMENTS**
 
 </div>
 
-A space for prototypes, small experiments, unfinished ideas, and future projects. Not every experiment needs to become a product.
+A changing collection of prototypes, small experiments, unfinished ideas, and things worth testing.
 
-**FOCUS:** Experiments · Learning · Discovery
+- **DOMAIN** / Exploration
+- **FOCUS** / Prototypes · Learning
+- **STATE** / Always open
 
-[BROWSE ALL REPOSITORIES ↗](https://github.com/codewithhira-cwh?tab=repositories)
+<div align="center">
+
+[ INSPECT ALL REPOSITORIES ↗ ](https://github.com/codewithhira-cwh?tab=repositories)
+
+</div>
 
 </td>
 </tr>
@@ -201,13 +254,13 @@ A space for prototypes, small experiments, unfinished ideas, and future projects
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171020,100:30204a&height=2&section=header" width="100%" alt="section divider"/>
+<sub>CASE NOTE // Projects evolve. Descriptions should evolve with them.</sub>
 
-<sub>04 — THE TOOLKIT / WHAT I'M EXPLORING</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090609,50:52101d,100:090609&height=3&section=header" width="100%" alt="Crimson divider"/>
 
-# CURIOSITY IN PROGRESS
+<sub>04 / THE EXPERIMENT ROOM</sub>
 
-<img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,linux,vscode&theme=dark" alt="C, Python, HTML, CSS, JavaScript, Git, GitHub, Linux and VS Code"/>
+# CURRENT INVESTIGATIONS
 
 </div>
 
@@ -215,24 +268,25 @@ A space for prototypes, small experiments, unfinished ideas, and future projects
 <tr>
 <td width="50%" valign="top">
 
-### CURRENT EXPLORATION
+### THE FOUNDATIONS
 
+- C programming
+- Python
 - Computer science fundamentals
-- C programming and Python
-- HTML, CSS, and JavaScript
-- Git, GitHub, and Linux
-- Understanding how AI applications work
+- HTML · CSS · JavaScript
+- Git and GitHub
+- Linux and developer tools
 
 </td>
 <td width="50%" valign="top">
 
-### THE DIRECTION
+### THE LONG GAME
 
-- Strong programming foundations
-- Better problem-solving skills
-- Complete and maintainable applications
+- Problem-solving and DSA
+- Full-stack application development
 - Backend and database engineering
-- Useful AI-powered products
+- AI-powered applications
+- Building useful, maintainable software
 
 </td>
 </tr>
@@ -240,7 +294,9 @@ A space for prototypes, small experiments, unfinished ideas, and future projects
 
 <div align="center">
 
-<sub>TOOLS ARE JUST TOOLS. THE THINKING BEHIND THEM MATTERS.</sub>
+<img src="https://skillicons.dev/icons?i=c,python,html,css,js,git,github,linux,vscode&theme=dark" alt="Technologies being explored: C, Python, HTML, CSS, JavaScript, Git, GitHub, Linux and VS Code"/>
+
+<sub>THE TOOL IS NOT THE THINKER. THE THINKER GIVES THE TOOL A PURPOSE.</sub>
 
 </div>
 
@@ -248,9 +304,9 @@ A space for prototypes, small experiments, unfinished ideas, and future projects
 
 <div align="center">
 
-<sub>05 — BEYOND THE CODE / THE HUMAN SIDE</sub>
+<sub>05 / OFF-SCREEN RECORD</sub>
 
-# OUTSIDE THE TERMINAL
+# THE HUMAN VARIABLE
 
 </div>
 
@@ -258,50 +314,54 @@ A space for prototypes, small experiments, unfinished ideas, and future projects
 <tr>
 <td align="center" width="25%">
 
-### MUSIC
+**MUSIC**
 
-<sub>Soundtracks for thought.</sub>
-
-</td>
-<td align="center" width="25%">
-
-### FILMS
-
-<sub>Stories that stay in mind.</sub>
+<sub>Sound and atmosphere</sub>
 
 </td>
 <td align="center" width="25%">
 
-### TECHNOLOGY
+**FILMS**
 
-<sub>Always asking what's next.</sub>
+<sub>Stories and perspective</sub>
 
 </td>
 <td align="center" width="25%">
 
-### IDEAS
+**TECHNOLOGY**
 
-<sub>Thinking beyond the obvious.</sub>
+<sub>What could exist next</sub>
+
+</td>
+<td align="center" width="25%">
+
+**IDEAS**
+
+<sub>Questions worth exploring</sub>
 
 </td>
 </tr>
 </table>
 
-I enjoy music, technology, AI, films, stories, and learning something new. Sometimes the best ideas begin away from the keyboard.
+Away from code, I enjoy music, technology, AI, films, stories, and learning. Curiosity doesn't switch off when the editor closes.
 
 ---
 
 <div align="center">
 
-<sub>06 — THE BUILD LOG / PROGRESS, NOT PERFECTION</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090609,50:52101d,100:090609&height=3&section=header" width="100%" alt="Crimson divider"/>
+
+<sub>06 / ACTIVITY SURVEILLANCE — PUBLIC GITHUB DATA</sub>
 
 # THE WORK LEAVES A TRACE
 
-<img src="https://github-readme-stats.vercel.app/api?username=codewithhira-cwh&show_icons=true&hide_border=true&bg_color=09070F&title_color=C4B5FD&text_color=D1D5DB&icon_color=A78BFA&rank_icon=github" height="165" alt="GitHub contribution statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=codewithhira-cwh&show_icons=true&hide_border=true&bg_color=090609&title_color=cf344b&text_color=d9cdd0&icon_color=ad263b&rank_icon=github" height="165" alt="GitHub statistics"/>
 
-<img src="https://streak-stats.demolab.com?user=codewithhira-cwh&hide_border=true&background=09070F&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=D1D5DB&dates=88809A" height="165" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=codewithhira-cwh&hide_border=true&background=090609&ring=ad263b&fire=cf344b&currStreakLabel=cf344b&sideLabels=d9cdd0&dates=8f8588" height="165" alt="GitHub contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithhira-cwh&bg_color=09070F&color=C4B5FD&line=8B5CF6&point=E9D5FF&area=true&hide_border=true" width="98%" alt="GitHub activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithhira-cwh&bg_color=090609&color=d9cdd0&line=ad263b&point=cf344b&area=true&hide_border=true" width="98%" alt="GitHub activity graph"/>
+
+<sub>These visualizations depend on third-party services and GitHub's public activity data.</sub>
 
 </div>
 
@@ -309,16 +369,21 @@ I enjoy music, technology, AI, films, stories, and learning something new. Somet
 
 <div align="center">
 
-<sub>07 — THE PRINCIPLE / WHAT I'M HERE TO DO</sub>
+<sub>07 / FINAL ENTRY</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:08070D,50:1C1230,100:3A2460&height=150&section=footer&text=STILL%20BECOMING.&fontSize=34&fontColor=FFFFFF&fontAlignY=43&desc=NOT%20HERE%20TO%20LOOK%20FINISHED.%20HERE%20TO%20BECOME%20BETTER.&descSize=11&descAlignY=70&descColor=D8C8FF" width="100%" alt="Still becoming"/>
+# THE FILE IS NEVER COMPLETE.
 
-### HIRALAL KUMAR / HIRA
+**A profile is a snapshot. A person is a work in progress.**
 
+<img src="https://img.shields.io/badge/HIRA-ORIGINAL%20IDENTITY-9d1b32?style=for-the-badge&labelColor=090609" alt="HIRA original identity"/>
+
+### HIRALAL KUMAR
 **FOUNDER — CODEWITHHIRA**
 
-[GitHub](https://github.com/codewithhira-cwh) · [Website](https://codehira-ai.vercel.app) · [Email](mailto:codewithhira2@gmail.com)
+[ GITHUB ](https://github.com/codewithhira-cwh) &nbsp;·&nbsp; [ CODEWITHHIRA ](https://codehira-ai.vercel.app) &nbsp;·&nbsp; [ CONTACT ](mailto:codewithhira2@gmail.com)
 
-<sub>BUILT WITH CURIOSITY. IMPROVED THROUGH CONSISTENCY.</sub>
+<sub>THINK CLEARLY. BUILD WITH PURPOSE. KEEP EVOLVING.</sub>
+
+**END OF FILE // CWH-001**
 
 </div>
