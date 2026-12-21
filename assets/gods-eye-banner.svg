@@ -1,23 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050506"/><stop offset=".55" stop-color="#16080d"/><stop offset="1" stop-color="#050506"/></linearGradient>
- <radialGradient id="moon"><stop stop-color="#e7dfe0"/><stop offset=".72" stop-color="#b9aeb1"/><stop offset="1" stop-color="#6f202d"/></radialGradient>
- <linearGradient id="red"><stop stop-color="#5d101b"/><stop offset=".5" stop-color="#e02b43"/><stop offset="1" stop-color="#5d101b"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030305"/><stop offset=".48" stop-color="#17070e"/><stop offset="1" stop-color="#030305"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#f1e9e9"/><stop offset=".66" stop-color="#b9aeb1"/><stop offset="1" stop-color="#681321"/></radialGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5d101b"/><stop offset=".5" stop-color="#ed304b"/><stop offset="1" stop-color="#5d101b"/></linearGradient>
+ <linearGradient id="page" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20151a"/><stop offset=".5" stop-color="#09080b"/><stop offset="1" stop-color="#3a101b"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#3a0c17"/><stop offset=".5" stop-color="#c12740"/><stop offset="1" stop-color="#4a0d1a"/></linearGradient>
  <pattern id="lines" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36L36 0" stroke="#a51d31" stroke-opacity=".09" stroke-width="1"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter>
 </defs>
 <rect width="1200" height="430" fill="url(#bg)"/><rect width="1200" height="430" fill="url(#lines)"/>
-<path d="M0 20H1200M0 410H1200" stroke="#9d1c30" stroke-width="1" opacity=".65"/>
-<circle cx="930" cy="175" r="115" fill="#b51e35" opacity=".22" filter="url(#glow)"/>
-<circle cx="930" cy="175" r="91" fill="url(#moon)"/>
-<path d="M850 117q35-30 63 0t64 0M843 192q35-30 63 0t64 0M860 245q35-30 63 0t64 0" fill="none" stroke="#3a0c14" stroke-width="7" opacity=".22"/>
-<path d="M785 330q55-90 100-70 35 15 44 80M1050 340q-40-90-78-76-34 13-47 76" fill="#050506" stroke="#6e1725" stroke-width="2"/>
+<!-- distant 3D architecture -->
+<g opacity=".34" stroke="#7e1b2d" fill="none">
+ <path d="M0 315L360 210 690 315 1200 175M0 365L360 260 690 365 1200 225" stroke-width="2"/>
+ <path d="M80 430L360 210M220 430L430 232M390 430L500 260M1110 430L860 260M980 430L820 245" stroke-width="1"/>
+ <path d="M0 390L360 285 690 390 1200 250" stroke="#d12a42" stroke-opacity=".5"/>
+</g>
+<!-- red eclipse and atmospheric depth -->
+<circle cx="936" cy="165" r="143" fill="#b51e35" opacity=".2" filter="url(#glow)"/>
+<circle cx="936" cy="165" r="100" fill="url(#moon)"/>
+<path d="M849 111q38-32 68 0t68 0M845 182q38-32 68 0t68 0M866 235q38-32 68 0t68 0" fill="none" stroke="#3a0c14" stroke-width="7" opacity=".2"/>
+<!-- floating 3D black archive pages -->
+<g transform="translate(760 55) rotate(-13 90 100)">
+ <path d="M34 24L182 0 216 183 68 211Z" fill="#000" opacity=".55" filter="url(#shadow)" transform="translate(12 15)"/>
+ <path d="M34 24L182 0 216 183 68 211Z" fill="url(#page)" stroke="#9d2034" stroke-width="2"/>
+ <path d="M48 42L169 22M53 62L174 42M58 82L179 62M63 102L184 82M68 122L189 102" stroke="#c6aeb3" stroke-opacity=".32" stroke-width="3"/>
+ <path d="M68 211L216 183L204 196L57 225Z" fill="#4a101d" stroke="#b92740" stroke-width="1"/>
+ <path d="M182 0L216 183L204 196L169 22Z" fill="#6b1526" opacity=".65"/>
+</g>
+<g transform="translate(1030 245) rotate(16 45 50)" opacity=".78">
+ <path d="M8 8L82 0 94 95 20 105Z" fill="#08070a" stroke="#9d2034" stroke-width="2"/>
+ <path d="M20 27L72 20M22 42L75 35M24 57L77 50" stroke="#d3c4c8" stroke-opacity=".35" stroke-width="2"/>
+</g>
+<!-- angular 3D shards -->
+<g stroke="#a51d31" stroke-width="1.5">
+ <path d="M690 45L735 14L724 94L690 45Z" fill="#220811" opacity=".9"/>
+ <path d="M1120 45L1168 18L1145 116L1120 45Z" fill="#390d19" opacity=".85"/>
+ <path d="M680 280L730 238L716 335L680 280Z" fill="#16070d"/>
+ <path d="M1125 255L1178 220L1156 327L1125 255Z" fill="#240912"/>
+</g>
+<!-- foreground silhouette -->
+<path d="M790 356q48-100 105-84 35 12 48 92M1072 360q-39-94-82-79-32 12-47 79" fill="#030305" stroke="#701728" stroke-width="2"/>
 <g fill="#070709" stroke="#8d1b2c" stroke-opacity=".8"><path d="M105 310q45-115 90-155-7 78-55 171z"/><path d="M165 345q35-125 95-178-15 100-64 183z"/><path d="M1080 320q-25-110-76-170 3 80 43 185z"/></g>
-<text x="76" y="78" fill="#d32b43" font-family="monospace" font-size="17" letter-spacing="7">CODEWITHHIRA  /  CASE FILE 001</text>
+<!-- foreground floor reflection -->
+<path d="M70 392L650 392L820 430H0Z" fill="#090609" opacity=".72"/>
+<path d="M75 397H645" stroke="url(#red)" stroke-width="2" opacity=".9"/>
+<path d="M0 20H1200M0 410H1200" stroke="#9d1c30" stroke-width="1" opacity=".65"/>
+<text x="76" y="78" fill="#d32b43" font-family="monospace" font-size="17" letter-spacing="7">CODEWITHHIRA / CASE FILE 001</text>
 <text x="72" y="210" fill="#f2ecee" font-family="Georgia,serif" font-size="112" font-weight="bold" letter-spacing="5">HIRA</text>
 <text x="78" y="260" fill="#d12a42" font-family="monospace" font-size="24" letter-spacing="8">THE GOD'S EYE</text>
 <path d="M78 288H635" stroke="url(#red)" stroke-width="2"/>
-<text x="78" y="333" fill="#d9cdd0" font-family="monospace" font-size="17" letter-spacing="3">HIRALAL KUMAR  /  FOUNDER</text>
+<text x="78" y="333" fill="#d9cdd0" font-family="monospace" font-size="17" letter-spacing="3">HIRALAL KUMAR / FOUNDER</text>
 <text x="78" y="367" fill="#8f8588" font-family="monospace" font-size="13" letter-spacing="2">OBSERVE EVERYTHING. QUESTION THE OBVIOUS. BUILD THE UNKNOWN.</text>
 <text x="1118" y="395" text-anchor="end" fill="#9c2738" font-family="monospace" font-size="12" letter-spacing="3">RESTRICTED // CWH-001</text>
 </svg>
