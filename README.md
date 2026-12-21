@@ -27,6 +27,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/codewithhira-cwh/codewithhira-cwh/theme/gods-eye-archive-panels/assets/gods-eye-theme-divider.svg" width="100%" alt="The God’s Eye crimson archive divider"/>
+
+</div>
+
 ---
 
 <table>
@@ -214,6 +220,12 @@
 </div>
 
 <sub>My process is not a superpower. It is a habit I keep developing.</sub>
+
+</div>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/codewithhira-cwh/codewithhira-cwh/theme/gods-eye-archive-panels/assets/gods-eye-theme-divider.svg" width="100%" alt="The God’s Eye crimson archive divider"/>
 
 </div>
 
@@ -544,6 +556,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/codewithhira-cwh/codewithhira-cwh/theme/gods-eye-archive-panels/assets/gods-eye-theme-divider.svg" width="100%" alt="The God’s Eye crimson archive divider"/>
+
+</div>
+
 ---
 
 <div align="center">
@@ -613,6 +631,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/codewithhira-cwh/codewithhira-cwh/theme/gods-eye-archive-panels/assets/gods-eye-theme-divider.svg" width="100%" alt="The God’s Eye crimson archive divider"/>
+
+</div>
+
 ---
 
 <div align="center">
@@ -634,6 +658,12 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=codewithhira-cwh&bg_color=090609&color=d9cdd0&line=ad263b&point=cf344b&area=true&hide_border=true" width="98%" alt="GitHub activity graph"/>
 
 <sub>These visualizations depend on third-party services and GitHub's public activity data.</sub>
+
+</div>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/codewithhira-cwh/codewithhira-cwh/theme/gods-eye-archive-panels/assets/gods-eye-theme-divider.svg" width="100%" alt="The God’s Eye crimson archive divider"/>
 
 </div>
 
