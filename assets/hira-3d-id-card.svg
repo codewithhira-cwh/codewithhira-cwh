@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080812"/><stop offset=".55" stop-color="#21103c"/><stop offset="1" stop-color="#4a102c"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c084fc"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+ </defs>
+ <rect x="75" y="65" width="850" height="470" rx="34" fill="#05050b" opacity=".75" filter="url(#shadow)"/>
+ <g transform="translate(40 20) rotate(-2 460 270)">
+ <rect x="75" y="55" width="850" height="470" rx="30" fill="url(#bg)" stroke="url(#edge)" stroke-width="3"/>
+ <path d="M75 280 Q500 190 925 280" fill="none" stroke="#ffffff" opacity=".08" stroke-width="2"/>
+ <circle cx="780" cy="150" r="160" fill="#8b5cf6" opacity=".10"/>
+ <circle cx="850" cy="390" r="190" fill="#fb7185" opacity=".07"/>
+ <text x="120" y="112" fill="#c4b5fd" font-family="monospace" font-size="19" letter-spacing="5">CODEWITHHIRA / DIGITAL ID</text>
+ <rect x="120" y="155" width="220" height="250" rx="18" fill="#110d20" stroke="#a78bfa" stroke-width="2"/>
+ <image href="https://github.com/codewithhira-cwh.png" x="130" y="165" width="200" height="200" preserveAspectRatio="xMidYMid slice"/>
+ <text x="230" y="390" text-anchor="middle" fill="#f5d0fe" font-family="monospace" font-size="14">HIRA // BUILDER</text>
+ <text x="390" y="205" fill="#ffffff" font-family="Arial,sans-serif" font-size="42" font-weight="700">HIRALAL KUMAR</text>
+ <text x="392" y="250" fill="#d8b4fe" font-family="monospace" font-size="26" letter-spacing="4">H I R A</text>
+ <text x="392" y="305" fill="#fda4af" font-family="monospace" font-size="17" letter-spacing="3">FOUNDER · CODEWITHHIRA</text>
+ <text x="392" y="350" fill="#e9d5ff" font-family="Arial,sans-serif" font-size="20">BCA STUDENT  /  DEVELOPER IN THE MAKING</text>
+ <text x="392" y="390" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="17">AI · SOFTWARE · OPEN SOURCE</text>
+ <path d="M120 445 H880" stroke="#a78bfa" opacity=".55"/>
+ <text x="120" y="485" fill="#c4b5fd" font-family="monospace" font-size="16" letter-spacing="2">THINK  /  BUILD  /  IMPROVE</text>
+ <text x="880" y="485" text-anchor="end" fill="#fda4af" font-family="monospace" font-size="16">ID: HIRA-001</text>
+ </g>
+</svg>
