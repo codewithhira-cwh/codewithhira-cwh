@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<defs>
+ <linearGradient id="bg" x2="1"><stop stop-color="#050407"/><stop offset=".48" stop-color="#260711"/><stop offset="1" stop-color="#050407"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#4b0c1a" stop-opacity="0"/><stop offset=".5" stop-color="#d52b4c"/><stop offset="1" stop-color="#4b0c1a" stop-opacity="0"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#ffb3bf"/><stop offset=".25" stop-color="#bd1d3b"/><stop offset="1" stop-color="#3b0714"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="1200" height="150" fill="url(#bg)"/>
+<path d="M0 18H1200M0 132H1200" stroke="#5d1426" stroke-width="1"/>
+<path d="M0 75H1200" stroke="url(#line)" stroke-width="2"/>
+<circle cx="1040" cy="75" r="43" fill="#d52345" opacity=".24" filter="url(#glow)"/>
+<circle cx="1040" cy="75" r="31" fill="url(#moon)"/>
+<path d="M1020 45Q1057 76 1020 105Q1068 95 1071 66Q1063 43 1020 45Z" fill="#080609"/>
+<path d="M40 42H235M40 108H235M965 42H1160M965 108H1160" stroke="#9e263f" stroke-width="1"/>
+<path d="M40 42l12 12m-12 54 12-12M1160 42l-12 12m12 54-12-12" stroke="#d52b4c" fill="none"/>
+<text x="70" y="69" fill="#f0dce0" font-family="Georgia,serif" font-size="24" letter-spacing="5">THE GOD'S EYE</text>
+<text x="72" y="96" fill="#c94b62" font-family="monospace" font-size="11" letter-spacing="4">IDENTITY ARCHIVE // CWH-001</text>
+<text x="880" y="82" fill="#d7a4ad" font-family="monospace" font-size="10" letter-spacing="2" text-anchor="end">OBSERVE • ANALYZE • BUILD</text>
+</svg>
